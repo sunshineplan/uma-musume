@@ -53,8 +53,7 @@
 <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
 <img
   bind:this={imageElement}
-  class={type}
-  class:selected
+  class={[type, { selected }]}
   {style}
   src={src || blank}
   {title}

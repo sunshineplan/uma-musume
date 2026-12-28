@@ -24,7 +24,7 @@
       <!-- svelte-ignore a11y_click_events_have_key_events -->
       <!-- svelte-ignore a11y_no_static_element_interactions -->
       <span
-        class:checked={uma.support.type == value}
+        class={{ checked: uma.support.type == value }}
         onclick={() => {
           if (supports) supports.scrollTop = 0;
           if (uma.support.type == value) uma.support.type = undefined;
@@ -42,7 +42,7 @@
       <!-- svelte-ignore a11y_click_events_have_key_events -->
       <!-- svelte-ignore a11y_no_static_element_interactions -->
       <span
-        class:checked={uma.support.rare == r}
+        class={{ checked: uma.support.rare == r }}
         onclick={() => {
           if (supports) supports.scrollTop = 0;
           if (uma.support.rare == r) uma.support.rare = undefined;
