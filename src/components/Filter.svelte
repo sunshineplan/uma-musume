@@ -23,8 +23,7 @@
 <!-- svelte-ignore a11y_click_events_have_key_events -->
 <!-- svelte-ignore a11y_no_static_element_interactions -->
 <span
-  class="toggle"
-  class:on={showFilter.status}
+  class={['toggle', { on: showFilter.status }]}
   bind:this={toggle}
   onclick={() => showFilter.toggle()}
 >
@@ -39,11 +38,11 @@
     />
   </svg>
 </span>
-<div class="filter" class:open={showFilter.status} bind:this={filter}>
+<div class={['filter', { open: showFilter.status }]} bind:this={filter}>
   <div class="info">
     <div>
       <h5>フィルタ:</h5>
-      <div class="button" class:hidden={uma.filter.name == ""}>
+      <div class={['button', { hidden: uma.filter.name == "" }]}>
         <!-- svelte-ignore a11y_consider_explicit_label -->
         <button
           class="btn-close"
@@ -74,8 +73,7 @@
       <!-- svelte-ignore a11y_click_events_have_key_events -->
       <!-- svelte-ignore a11y_no_static_element_interactions -->
       <span
-        class="nav-link"
-        class:active={type == "character"}
+        class={['nav-link', { active: type == "character" }]}
         onclick={() => (type = "character")}
       >
         キャラ
@@ -85,8 +83,7 @@
       <!-- svelte-ignore a11y_click_events_have_key_events -->
       <!-- svelte-ignore a11y_no_static_element_interactions -->
       <span
-        class="nav-link"
-        class:active={type == "support"}
+        class={['nav-link', { active: type == "support" }]}
         onclick={() => (type = "support")}
       >
         サポート
